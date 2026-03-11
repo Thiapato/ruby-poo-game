@@ -29,15 +29,3 @@ Le joueur humain affronte des ennemis et doit survivre en attaquant, en amélior
 
 * Ruby
 * Programmation Orientée Objet
-
-## Structure du projet
-
-jeu_POO
-├── app.rb
-├── app_2.rb
-├── app_3.rb
-├── Gemfile
-├── README.md
-└── lib
-  ├── player.rb
-  └── game.rb
